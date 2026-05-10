@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VR Club Bot | Игровой клуб будущего</title>
+    <meta
+      name="description"
+      content="VR Club Bot - игровой клуб с PlayStation 5, PlayStation 4, Nintendo Switch и Oculus. Аренда зала, детские праздники и игровые сессии."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/images/brand/vrclubbot-logo.png" />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="VR Club Bot">
+        <img src="assets/images/brand/vrclubbot-logo.png" alt="Логотип VR Club Bot" width="500" height="500" />
+        <span>VR Club Bot</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#zones">Зоны</a>
+        <a href="#rent">Аренда</a>
+        <a href="#address">Адрес</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="header-action booking-trigger" type="button" data-open-booking>Забронировать</button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">PS5 / PS4 / Nintendo / Oculus</p>
+          <div class="hero-title-card">
+            <h1 class="hero-title">Игровой клуб нового поколения</h1>
+          </div>
+          <p class="hero-copy">
+            Космическая атмосфера, мощные приставки, VR-погружение и готовый формат для встреч с друзьями,
+            семейных вечеров и детских праздников.
+          </p>
+          <div class="hero-actions" id="booking">
+            <a class="primary-button" href="tel:+375295160106">Позвонить</a>
+            <button class="secondary-button booking-trigger" type="button" data-open-booking>Забронировать</button>
+          </div>
+        </div>
+        <div class="hero-visual brand-core" aria-label="Фирменная эмблема VR Club Bot">
+          <div class="tech-frame">
+            <span class="frame-corner corner-top-left"></span>
+            <span class="frame-corner corner-top-right"></span>
+            <span class="frame-corner corner-bottom-left"></span>
+            <span class="frame-corner corner-bottom-right"></span>
+            <img src="assets/images/brand/vrclubbot-logo.png" alt="VR Club Bot" width="500" height="500" />
+            <div class="scanline" aria-hidden="true"></div>
+          </div>
+          <div class="data-rail rail-one">
+            <strong>Oculus</strong>
+            <span>15 / 30 / 60 минут</span>
+          </div>
+          <div class="data-rail rail-two">
+            <strong>Аренда зала</strong>
+            <span>Праздники и закрытые игры</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-strip" aria-label="Преимущества клуба">
+        <div>
+          <strong>4</strong>
+          <span>игровые платформы</span>
+        </div>
+        <div>
+          <strong>VR</strong>
+          <span>очки Oculus</span>
+        </div>
+        <div>
+          <strong>Kids</strong>
+          <span>детские праздники</span>
+        </div>
+        <div>
+          <strong>Hall</strong>
+          <span>аренда зала</span>
+        </div>
+      </section>
+
+      <section class="section" id="zones">
+        <div class="section-heading">
+          <p class="eyebrow">Игровые станции</p>
+          <h2>Выберите свою орбиту</h2>
+        </div>
+        <div class="zone-grid platform-grid">
+          <article class="zone-card platform-card featured">
+            <div class="platform-media">
+              <img src="assets/images/platforms/ps5vrclub.jpg" alt="Игровая зона PlayStation 5" width="1024" height="1536" loading="lazy" />
+            </div>
+            <div class="platform-body">
+              <div class="zone-icon">PS5</div>
+              <h3>PlayStation 5</h3>
+              <p>Новый уровень графики, быстрые матчи, спортивные игры, гонки и кооперативные приключения.</p>
+              <div class="platform-footer">
+                <div class="orbit-price">
+                  <span>1 час</span>
+                  <strong>8 руб.</strong>
+                </div>
+                <button class="price-booking" type="button" data-open-booking data-platform="PlayStation 5">Забронировать</button>
+              </div>
+            </div>
+          </article>
+          <article class="zone-card platform-card">
+            <div class="platform-media">
+              <img src="assets/images/platforms/ps4vrclub.jpg" alt="Игровая зона PlayStation 4" width="1024" height="1536" loading="lazy" />
+            </div>
+            <div class="platform-body">
+              <div class="zone-icon">PS4</div>
+              <h3>PlayStation 4</h3>
+              <p>Любимые хиты, удобный формат для друзей и спокойные игровые вечера без лишней подготовки.</p>
+              <div class="platform-footer">
+                <div class="orbit-price">
+                  <span>1 час</span>
+                  <strong>7 руб.</strong>
+                </div>
+                <button class="price-booking" type="button" data-open-booking data-platform="PlayStation 4">Забронировать</button>
+              </div>
+            </div>
+          </article>
+          <article class="zone-card platform-card">
+            <div class="platform-media">
+              <img src="assets/images/platforms/nintendovrclub.jpg" alt="Игровая зона Nintendo Switch" width="1024" height="1536" loading="lazy" />
+            </div>
+            <div class="platform-body">
+              <div class="zone-icon">NS</div>
+              <h3>Nintendo Switch</h3>
+              <p>Весёлые гонки, party-игры и лёгкий вход для компаний, семей и детских праздников.</p>
+              <div class="platform-footer">
+                <div class="orbit-price">
+                  <span>1 час</span>
+                  <strong>7 руб.</strong>
+                </div>
+                <button class="price-booking" type="button" data-open-booking data-platform="Nintendo Switch">Забронировать</button>
+              </div>
+            </div>
+          </article>
+          <article class="zone-card platform-card">
+            <div class="platform-media">
+              <img src="assets/images/platforms/oculusvrclub.jpg" alt="VR очки Oculus в игровом клубе" width="1024" height="1536" loading="lazy" />
+            </div>
+            <div class="platform-body">
+              <div class="zone-icon">VR</div>
+              <h3>Oculus VR</h3>
+              <p>Квесты, ритм-игры, космические миссии и эффект полного присутствия с первых секунд.</p>
+              <div class="vr-price-list" aria-label="Тарифы VR очков">
+                <div>
+                  <span>60 мин</span>
+                  <strong>18 руб.</strong>
+                </div>
+                <div>
+                  <span>30 мин</span>
+                  <strong>13 руб.</strong>
+                </div>
+                <div>
+                  <span>15 мин</span>
+                  <strong>5 руб.</strong>
+                </div>
+              </div>
+              <div class="platform-footer">
+                <button class="price-booking" type="button" data-open-booking data-platform="Oculus VR">Забронировать VR</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section rent-section" id="rent">
+        <div class="section-heading">
+          <p class="eyebrow">Аренда зала</p>
+          <h2>Праздник под ключ или свободная игра</h2>
+        </div>
+        <div class="rent-showcase">
+          <div class="rent-photo">
+            <img src="assets/images/rent/drvrclub.jpg" alt="Праздничная аренда зала VR Club Bot" width="1320" height="1702" loading="lazy" />
+            <div class="rent-photo-badge">
+              <strong>VR Club Bot</strong>
+              <span>зал для дней рождения и компаний</span>
+            </div>
+          </div>
+
+          <div class="rent-packages">
+            <article class="rent-card decorated">
+              <p class="rent-label">С праздничным оформлением</p>
+              <div class="rent-prices">
+                <div>
+                  <span>2 часа</span>
+                  <strong>200 руб.</strong>
+                </div>
+                <div>
+                  <span>3 часа</span>
+                  <strong>270 руб.</strong>
+                </div>
+                <div>
+                  <span>доп. час</span>
+                  <strong>50 руб.</strong>
+                </div>
+              </div>
+              <ul class="rent-list">
+                <li>Три зоны с приставками PlayStation и Nintendo Switch с поддержкой Kinect</li>
+                <li>Три зоны виртуальной реальности</li>
+                <li>Место для сладкого стола и отдыха</li>
+                <li>Украшение зала воздушными шарами</li>
+                <li>Световое и музыкальное оформление</li>
+                <li>Подарок от клуба для именинника</li>
+              </ul>
+              <button class="rent-booking" type="button" data-open-booking data-booking-type="Аренда зала">Забронировать праздник</button>
+            </article>
+
+            <article class="rent-card">
+              <p class="rent-label">Без оформления</p>
+              <div class="simple-rent-price">
+                <span>1 час</span>
+                <strong>80 руб.</strong>
+              </div>
+              <ul class="rent-list">
+                <li>Зоны с приставками PlayStation и Nintendo Switch с поддержкой Kinect</li>
+                <li>Зоны виртуальной реальности</li>
+                <li>Место для сладкого стола и отдыха</li>
+              </ul>
+              <button class="rent-booking" type="button" data-open-booking data-booking-type="Аренда зала">Забронировать зал</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section map-section" id="address">
+        <div class="section-heading">
+          <p class="eyebrow">Где нас найти</p>
+          <h2>Витебск, улица Димитрова, 10А</h2>
+        </div>
+        <div class="map-showcase">
+          <div class="address-card">
+            <span class="address-pin" aria-hidden="true"></span>
+            <p class="address-label">VR Club Bot</p>
+            <h3>г. Витебск, ул. Димитрова, 10А</h3>
+            <p>Открывайте карту, стройте маршрут и приезжайте на игровую сессию, VR или аренду зала.</p>
+            <a
+              class="route-button"
+              href="https://www.google.com/maps/search/?api=1&query=%D0%92%D0%B8%D1%82%D0%B5%D0%B1%D1%81%D0%BA%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B0%2010%D0%90"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Построить маршрут
+            </a>
+          </div>
+          <div class="map-frame">
+            <iframe
+              title="Карта VR Club Bot, Витебск, улица Димитрова 10А"
+              src="https://www.google.com/maps?q=%D0%92%D0%B8%D1%82%D0%B5%D0%B1%D1%81%D0%BA%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B0%2010%D0%90&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contacts">
+        <div>
+          <p class="eyebrow">Связь с базой</p>
+          <h2 class="contact-title"><span>Забронируйте</span><span>игру или зал</span></h2>
+          <p>Сообщите дату, время, количество игроков и возраст детей - подберём формат, платформы и длительность.</p>
+        </div>
+        <div class="contact-panel">
+          <a href="tel:+375295160106">+375 29 516 0106</a>
+          <a href="https://t.me/VRclubBot" target="_blank" rel="noreferrer">Telegram @VRclubBot</a>
+          <a href="https://wa.me/375295160106" target="_blank" rel="noreferrer">WhatsApp</a>
+          <span>Ежедневно: 10:00 - 23:00</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>VR Club Bot</span>
+      <span>PlayStation 5 · PlayStation 4 · Nintendo Switch · Oculus</span>
+    </footer>
+
+    <dialog class="booking-dialog" id="bookingDialog" aria-labelledby="bookingTitle">
+      <form class="booking-form" id="bookingForm">
+        <div class="booking-head">
+          <div>
+            <p class="eyebrow">Бронирование</p>
+            <h2 id="bookingTitle">Собрать заявку</h2>
+          </div>
+          <button class="dialog-close" type="button" data-close-booking aria-label="Закрыть форму">×</button>
+        </div>
+
+        <fieldset class="booking-choice">
+          <legend>Формат</legend>
+          <label>
+            <input type="radio" name="bookingType" value="Игра на консоли" checked />
+            <span>Игра</span>
+          </label>
+          <label>
+            <input type="radio" name="bookingType" value="Аренда зала" />
+            <span>Аренда зала</span>
+          </label>
+        </fieldset>
+
+        <div class="form-grid">
+          <label class="form-field console-field">
+            <span>Платформа</span>
+            <select name="platform">
+              <option>PlayStation 5</option>
+              <option>PlayStation 4</option>
+              <option>Nintendo Switch</option>
+              <option>Oculus VR</option>
+            </select>
+          </label>
+
+          <label class="form-field">
+            <span>Количество человек</span>
+            <input type="number" name="people" min="1" max="40" placeholder="Например, 6" required />
+          </label>
+
+          <label class="form-field">
+            <span>Средний возраст</span>
+            <input type="number" name="age" min="3" max="99" placeholder="Например, 10" required />
+          </label>
+
+          <label class="form-field">
+            <span>Дата</span>
+            <input type="date" name="date" required />
+          </label>
+
+          <label class="form-field">
+            <span>Время начала</span>
+            <input type="time" name="startTime" required />
+          </label>
+
+          <label class="form-field">
+            <span>Сколько по времени</span>
+            <select name="duration" required>
+              <option value="">Выберите длительность</option>
+              <option>15 минут</option>
+              <option>30 минут</option>
+              <option>1 час</option>
+              <option>2 часа</option>
+              <option>3 часа</option>
+              <option>4 часа</option>
+              <option>Другое, обсудить</option>
+            </select>
+          </label>
+
+          <label class="form-field">
+            <span>Имя заказчика</span>
+            <input type="text" name="customerName" placeholder="Ваше имя" autocomplete="name" required />
+          </label>
+
+          <label class="form-field">
+            <span>Телефон</span>
+            <input type="tel" name="phone" placeholder="+375 29 000 00 00" autocomplete="tel" required />
+          </label>
+
+          <label class="form-field full-field">
+            <span>Комментарий</span>
+            <textarea name="comment" rows="3" placeholder="Возраст детей, пожелания по играм, праздник или обычная встреча"></textarea>
+          </label>
+        </div>
+
+        <p class="booking-note">
+          После отправки откроется письмо с готовой заявкой. Чтобы заявки уходили автоматически, нужен email для подключения формы.
+        </p>
+
+        <button class="submit-booking" type="submit">Отправить заявку</button>
+      </form>
+    </dialog>
+
+    <script src="scripts/config.js"></script>
+    <script src="scripts/starfield.js"></script>
+    <script src="scripts/booking.js"></script>
+  </body>
+</html>

@@ -1,0 +1,350 @@
+@media (max-width: 980px) {
+  .site-header {
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    border-radius: 8px;
+  }
+
+  .main-nav {
+    order: 3;
+    display: flex;
+    flex: 1 0 100%;
+    justify-content: flex-start;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 4px 2px 2px;
+    scrollbar-width: none;
+  }
+
+  .main-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .main-nav a {
+    flex: 0 0 auto;
+    padding: 9px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text);
+    font-size: 0.88rem;
+  }
+
+  .hero,
+  .section-heading,
+  .experience-band,
+  .rent-showcase,
+  .rent-packages,
+  .map-showcase,
+  .contact-section {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 70px;
+  }
+
+  .hero-visual {
+    min-height: 480px;
+  }
+
+  .zone-grid,
+  .platform-grid,
+  .stats-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .platform-card {
+    min-height: 590px;
+  }
+
+  .rent-photo,
+  .rent-card {
+    min-height: auto;
+  }
+
+  .rent-photo {
+    aspect-ratio: 16 / 12;
+  }
+}
+
+@media (max-width: 680px) {
+  .site-header {
+    width: calc(100% - 20px);
+    margin-top: 10px;
+    padding: 8px;
+  }
+
+  .brand span {
+    display: inline;
+    font-size: 0.82rem;
+  }
+
+  .header-action {
+    min-height: 40px;
+    padding-inline: 14px;
+    font-size: 0.86rem;
+  }
+
+  .main-nav {
+    gap: 6px;
+  }
+
+  .main-nav a {
+    padding: 8px 10px;
+    font-size: 0.82rem;
+  }
+
+  .hero,
+  .stats-strip,
+  .section,
+  .experience-band,
+  .map-section,
+  .contact-section,
+  .site-footer {
+    width: calc(100% - 20px);
+  }
+
+  h1 {
+    font-size: clamp(2.22rem, 13vw, 3.55rem);
+    line-height: 1.08;
+  }
+
+  h2 {
+    font-size: clamp(1.78rem, 9vw, 2.6rem);
+  }
+
+  .eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+  }
+
+  .hero {
+    padding-top: 44px;
+    gap: 20px;
+  }
+
+  .hero-content {
+    max-width: none;
+  }
+
+  .hero-title-card {
+    width: 100%;
+    min-height: 300px;
+    padding: 20px;
+  }
+
+  .hero-title {
+    max-width: 12ch;
+    font-size: clamp(1.9rem, 8.8vw, 2.8rem);
+    line-height: 1.12;
+  }
+
+  .hero-copy {
+    margin-top: 18px;
+    font-size: 0.98rem;
+    line-height: 1.6;
+  }
+
+  .hero-actions,
+  .site-footer {
+    flex-direction: column;
+  }
+
+  .primary-button,
+  .secondary-button {
+    width: 100%;
+  }
+
+  .hero-visual {
+    min-height: 315px;
+  }
+
+  .hero-visual > img {
+    width: min(72vw, 280px);
+    border-radius: 28px;
+  }
+
+  .tech-frame {
+    width: min(74vw, 310px);
+    border-radius: 16px;
+    transform: none;
+  }
+
+  .data-rail,
+  .system-card {
+    display: none;
+  }
+
+  .section {
+    padding-top: 64px;
+  }
+
+  .stats-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .zone-grid,
+  .platform-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-strip div {
+    min-height: 88px;
+    padding: 18px;
+  }
+
+  .zone-card {
+    min-height: auto;
+  }
+
+  .platform-card {
+    min-height: auto;
+  }
+
+  .platform-media {
+    height: min(78vw, 360px);
+  }
+
+  .platform-body {
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .experience-band,
+  .contact-section {
+    margin-top: 64px;
+    padding: 22px;
+  }
+
+  .rent-showcase {
+    gap: 14px;
+  }
+
+  .rent-photo {
+    aspect-ratio: 1 / 1.1;
+  }
+
+  .rent-photo-badge {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    padding: 13px;
+  }
+
+  .rent-card {
+    padding: 20px;
+  }
+
+  .rent-prices {
+    grid-template-columns: 1fr;
+  }
+
+  .rent-booking {
+    width: 100%;
+    margin-top: 22px;
+  }
+
+  .address-card {
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .address-pin {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 22px;
+    border-radius: 15px 15px 15px 4px;
+  }
+
+  .address-pin::after {
+    inset: 15px;
+  }
+
+  .route-button {
+    width: 100%;
+    margin-top: 24px;
+  }
+
+  .map-frame,
+  .map-frame iframe {
+    min-height: 340px;
+  }
+
+  .mission {
+    min-height: 68px;
+    padding: 14px;
+  }
+
+  .platform-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .price-booking {
+    width: 100%;
+  }
+
+  .orbit-price {
+    width: 100%;
+  }
+
+  .contact-panel a,
+  .contact-panel span {
+    min-height: 50px;
+  }
+
+  .booking-form {
+    gap: 14px;
+    padding: 18px;
+  }
+
+  .booking-choice,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-field {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .site-header {
+    padding: 8px;
+  }
+
+  .brand img {
+    width: 38px;
+    height: 38px;
+  }
+
+  .header-action {
+    max-width: 180px;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.1;
+  }
+
+  .hero-title-card {
+    min-height: 235px;
+    padding: 20px;
+  }
+
+  .hero-title {
+    font-size: clamp(1.68rem, 8.4vw, 2.18rem);
+  }
+
+  .stats-strip strong {
+    font-size: 1.42rem;
+  }
+
+  .stats-strip span {
+    font-size: 0.86rem;
+  }
+
+  .platform-media {
+    height: 300px;
+  }
+}

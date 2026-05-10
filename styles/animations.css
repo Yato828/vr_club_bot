@@ -1,0 +1,33 @@
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes scan {
+  0% {
+    transform: translateY(-36%);
+    opacity: 0;
+  }
+
+  45%,
+  55% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(36%);
+    opacity: 0;
+  }
+}
+
+@keyframes priceSweep {
+  0%,
+  58% {
+    transform: translateX(-72%) rotate(8deg);
+  }
+
+  100% {
+    transform: translateX(72%) rotate(8deg);
+  }
+}
