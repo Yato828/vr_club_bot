@@ -8,7 +8,7 @@ function Footer() {
   return <footer className="site-footer">
     <div className="container footer-grid">
       <div>
-        <Link className="footer-brand" to="/">VR Club Bot</Link>
+        <Link className="footer-brand" to="/">VRclub Bot</Link>
         <p>Клуб виртуальной реальности в Витебске</p>
       </div>
       <div>
