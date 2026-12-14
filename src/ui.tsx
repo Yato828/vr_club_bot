@@ -2,12 +2,17 @@ import { useEffect, useRef, useState, type MouseEvent, type ReactNode } from 're
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { club, platform, type Slug } from './club';
 
+const gamesLink = { to: '/games', label: 'Каталог игр', icon: 'grid' } as const;
+const birthdayLink = { to: '/birthday', label: 'Дни рождения', icon: 'gift' } as const;
+const rentalLink = { to: '/rental', label: 'Прокат', icon: 'box' } as const;
+
+const quickNavigation = [rentalLink, birthdayLink, gamesLink];
 const navigation = [
   { to: '/', label: 'Главная', icon: 'home' },
-  { to: '/games', label: 'Каталог игр', icon: 'grid' },
-  { to: '/birthday', label: 'Дни рождения', icon: 'gift' },
+  gamesLink,
+  birthdayLink,
   { to: '/certificates', label: 'Сертификаты', icon: 'ticket' },
-  { to: '/rental', label: 'Прокат', icon: 'box' },
+  rentalLink,
   { to: '/map', label: 'Где нас найти', icon: 'pin' },
   { to: '/contacts', label: 'Контакты', icon: 'chat' },
 ] as const;
@@ -94,6 +99,9 @@ export function Header() {
           <span className="brand-symbol brand-cross" aria-hidden="true" />
           <span className="brand-symbol brand-square" aria-hidden="true" />
         </Link>
+        <nav className="header-quick-nav" aria-label="Быстрые ссылки">
+          {quickNavigation.map(item => <NavLink to={item.to} key={item.to}>{item.label}</NavLink>)}
+        </nav>
         <button className="icon-button menu-button" type="button" aria-label="Открыть меню" aria-haspopup="dialog" aria-expanded={menuOpen} aria-controls="site-menu" onClick={openMenu}>
           <span>Меню</span><Icon name="menu" size={24} />
         </button>
