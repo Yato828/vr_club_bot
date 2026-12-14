@@ -5,12 +5,12 @@ import { ContactMethods } from './ContactDialog';
 
 export default function Contacts() {
   return <div className="container page-body">
-    <Meta title="Контакты | VR Club Bot" description="Телефон, Telegram, WhatsApp, Viber и Instagram игрового клуба VR Club Bot в Витебске." />
+    <Meta title="Контакты | VR Club Bot" description="Телефон, Telegram, Instagram, Viber и WhatsApp игрового клуба VR Club Bot в Витебске." />
     <Breadcrumb><span aria-current="page">Контакты</span></Breadcrumb>
     <div className="page-heading"><h1>Контакты</h1><p>Как связаться с администратором клуба</p></div>
     <div className="contact-layout">
       <section className="contact-panel"><h2>Телефон и мессенджеры</h2>
-        <ContactMethods />
+        <ContactMethods phoneFirst />
       </section>
       <section className="address-panel">
         <h2>VR Club Bot в Витебске</h2>

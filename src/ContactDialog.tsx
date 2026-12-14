@@ -4,20 +4,21 @@ import { club } from './club';
 import { Icon } from './ui';
 
 const dialogId = 'club-contact-dialog';
+const phoneChannel = { name: 'Позвонить', detail: club.phone, href: `tel:${club.tel}`, icon: 'phone', newTab: false } as const;
 const channels = [
   { name: 'Telegram', detail: '@VRclubBot', href: club.telegram, icon: 'chat', newTab: true },
   { name: 'Instagram', detail: '@vrclub_bot', href: club.instagram, icon: 'camera', newTab: true },
   { name: 'Viber', detail: 'Открыть приложение', href: `viber://chat?number=${encodeURIComponent(club.tel)}`, icon: 'chat', newTab: false },
   { name: 'WhatsApp', detail: 'Открыть чат', href: club.whatsapp, icon: 'chat', newTab: true },
-  { name: 'Позвонить', detail: club.phone, href: `tel:${club.tel}`, icon: 'phone', newTab: false },
 ] as const;
 
 type OpenContactDialog = (trigger: HTMLButtonElement, draft?: string) => void;
 const ContactDialogContext = createContext<OpenContactDialog | null>(null);
 
-export function ContactMethods({ draft }: { draft?: string }) {
+export function ContactMethods({ draft, phoneFirst = false }: { draft?: string; phoneFirst?: boolean }) {
+  const methods = phoneFirst ? [phoneChannel, ...channels] : [...channels, phoneChannel];
   return <div className="contact-methods">
-    {channels.map(channel => <a key={channel.name} className="contact-row"
+    {methods.map(channel => <a key={channel.name} className="contact-row"
       href={channel.href === club.whatsapp && draft ? `${channel.href}?text=${encodeURIComponent(draft)}` : channel.href}
       target={channel.newTab ? '_blank' : undefined} rel={channel.newTab ? 'noreferrer' : undefined}>
       <Icon name={channel.icon} />
