@@ -248,7 +248,11 @@ section[id], .tariff-row[id] { scroll-margin-top: var(--header-clearance); }
 .rental-period-role, .rental-period-hint { color: var(--muted); }
 .rental-period input { font-variant-numeric: tabular-nums; }
 .rental-period-hint { grid-column: 1 / -1; font-size: 12px; }
-.rental-calc-summary { border: 1px solid var(--line); }
+.rental-calc-summary {
+  align-self: center;
+  padding: clamp(14px, 2vw, 24px);
+  border: 1px solid var(--line);
+}
 .rental-calc-result { display: grid; gap: 11px; }
 .rental-calc-summary .contact-button { width: 100%; margin-top: 2px; }
 .rental-total p { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 8px; margin-top: 3px; }
