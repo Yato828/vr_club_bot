@@ -1,6 +1,6 @@
-import { useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
-import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router-dom';
-import { club, clubEntrance, platform, type Slug } from './club';
+import { useEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
+import { Link, NavLink, useLocation } from 'react-router-dom';
+import { club, platform, type Slug } from './club';
 
 const navigation = [
   { to: '/', label: 'Главная', icon: 'home' },
@@ -114,47 +114,6 @@ export function Header() {
         </nav>
       </div>
     </dialog>
-  </>;
-}
-
-export function Footer() {
-  return <footer className="site-footer">
-    <div className="container footer-grid">
-      <div className="footer-identity">
-        <Link className="footer-brand" to="/">VR Club Bot</Link>
-        <p>Клуб виртуальной реальности в Витебске</p>
-      </div>
-      <div>
-        <h2>Как найти клуб</h2>
-        <Link className="footer-link" to="/map"><Icon name="pin" size={17} />{club.address}</Link>
-        <p>{clubEntrance}</p>
-      </div>
-      <div>
-        <h2>Связаться с клубом</h2>
-        <a className="footer-link" href={`tel:${club.tel}`}><Icon name="phone" size={17} />{club.phone}</a>
-        <div className="footer-socials">
-          <a className="footer-link" href={club.telegram} target="_blank" rel="noreferrer">Telegram <Icon name="diagonal" size={14} /></a>
-          <a className="footer-link" href={club.whatsapp} target="_blank" rel="noreferrer">WhatsApp <Icon name="diagonal" size={14} /></a>
-        </div>
-      </div>
-    </div>
-  </footer>;
-}
-
-export function AppFrame() {
-  const { pathname } = useLocation();
-  const main = useRef<HTMLElement>(null);
-  const previous = useRef(pathname);
-  useLayoutEffect(() => {
-    if (previous.current !== pathname) main.current?.focus({ preventScroll: true });
-    previous.current = pathname;
-  }, [pathname]);
-  return <>
-    <a className="skip-link" href="#main">К содержимому</a>
-    <Header />
-    <main id="main" ref={main} tabIndex={-1}><div className="route-content" key={pathname}><Outlet /></div></main>
-    <Footer />
-    <ScrollRestoration />
   </>;
 }
 

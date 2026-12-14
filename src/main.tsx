@@ -2,7 +2,7 @@ import { createRoot } from 'react-dom/client';
 import { createBrowserRouter, redirect, RouterProvider } from 'react-router-dom';
 import '@fontsource-variable/manrope';
 import './styles.css';
-import { AppFrame } from './ui';
+import { AppFrame } from './AppFrame';
 import Home from './Home';
 import Birthday from './Birthday';
 import Games from './Games';

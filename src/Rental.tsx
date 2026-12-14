@@ -4,6 +4,7 @@ import type { SectionContent } from './content-sections';
 import { Breadcrumb, CheckList, EquipmentImage, EquipmentPhoto, Icon, Meta, PlatformMark } from './ui';
 import { NotFound } from './NotFound';
 import { AccountRental } from './AccountRental';
+import { ContactButton } from './ContactDialog';
 import { RentalCalculator } from './RentalCalculator';
 
 function Rates({ product }: { product: Product }) {
@@ -31,9 +32,12 @@ export function RentalCatalog() {
     <Breadcrumb><span aria-current="page">Прокат</span></Breadcrumb>
     <div className="page-heading rental-heading">
       <h1>Прокат</h1>
-      <div className="rental-heading-links">
-        <a href="#rental-estimate" className="text-link">Рассчитать прокат <Icon name="arrow" size={16} /></a>
-        <a href="#accounts" className="text-link">К аренде аккаунтов <Icon name="arrow" size={16} /></a>
+      <div className="rental-heading-actions">
+        <div className="rental-heading-links">
+          <a href="#rental-estimate" className="text-link">Рассчитать прокат <Icon name="arrow" size={16} /></a>
+          <a href="#accounts" className="text-link">К аренде аккаунтов <Icon name="arrow" size={16} /></a>
+        </div>
+        <ContactButton />
       </div>
     </div>
     <div className="equipment-grid">
@@ -60,7 +64,10 @@ export function RentalDetail() {
   return <div className="container page-body">
     <Meta title={`${product.name} напрокат · VR Club Bot`} description={`Прокат ${product.name} в Витебске. Первые сутки ${price(product.firstDay)}, следующие ${price(product.nextDay)}.`} />
     <Breadcrumb><Link to="/rental">Прокат</Link><Icon name="chevron" size={14} /><span aria-current="page">{product.name}</span></Breadcrumb>
-    <div className="page-heading"><h1>{product.name}</h1><p>{platform[product.slug].kind} напрокат в Витебске.</p></div>
+    <div className="page-heading rental-heading">
+      <div><h1>{product.name}</h1><p>{platform[product.slug].kind} напрокат в Витебске.</p></div>
+      <ContactButton />
+    </div>
     <div className="rental-detail-layout">
       <div className={hasLandscapePhoto ? 'detail-photo-frame detail-photo-frame--landscape' : 'detail-photo-frame'}>
         <EquipmentImage className="detail-photo" slug={product.slug} priority sizes="(max-width: 740px) 100vw, 45vw" />
