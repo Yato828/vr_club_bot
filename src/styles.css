@@ -238,11 +238,16 @@ section[id], .tariff-row[id] { scroll-margin-top: var(--header-clearance); }
 .calculator-summary .check-list li { color: #e4eaff; }
 .calculator-summary .check-list svg { color: var(--green); }
 .rental-calculator { margin-top: clamp(21px, 3.6vw, 43px); }
-.rental-calc-fields { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 12px; max-width: 510px; }
+.rental-calc-fields { display: grid; gap: 12px; max-width: 510px; }
 .rental-calc-field { display: grid; min-width: 0; align-content: start; gap: 4px; color: var(--muted); font-size: 13px; font-weight: 680; }
-.rental-calc-field-wide { grid-column: 1 / -1; }
 .rental-calc-field :is(input, select) { width: 100%; min-width: 0; min-height: 44px; padding: 6px 9px; border: 1px solid var(--border); border-radius: 6px; background: var(--deep); color: var(--ink); font: inherit; font-size: 16px; }
 .rental-calc-field input[aria-invalid=true] { border-color: #dc8c9a; }
+.rental-period { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 10px; min-width: 0; margin: 0; padding: 7px 10px 10px; border: 1px solid var(--line); border-radius: 8px; }
+.rental-period legend { padding-inline: 5px; color: var(--ink); font-size: 14px; font-weight: 730; }
+.rental-period .rental-calc-field > span { color: var(--ink); }
+.rental-period-role, .rental-period-hint { color: var(--muted); }
+.rental-period input { font-variant-numeric: tabular-nums; }
+.rental-period-hint { grid-column: 1 / -1; font-size: 12px; }
 .rental-calc-summary { border: 1px solid var(--line); }
 .rental-calc-result { display: grid; gap: 11px; }
 .rental-calc-summary .contact-button { width: 100%; margin-top: 2px; }

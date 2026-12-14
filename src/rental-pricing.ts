@@ -2,6 +2,7 @@ import { maximumRentalDays, timezone, toMinor, weekdays, type Product } from './
 
 const dayMilliseconds = 86_400_000;
 const dateInMinsk = new Intl.DateTimeFormat('en-GB', { timeZone: timezone, year: 'numeric', month: '2-digit', day: '2-digit' });
+const rentalInputLabel = new Intl.DateTimeFormat('ru-BY', { timeZone: 'UTC', day: '2-digit', month: '2-digit', year: 'numeric' });
 export const rentalDateLabel = new Intl.DateTimeFormat('ru-BY', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'long' });
 
 export function rentalToday(now = new Date()) {
@@ -9,22 +10,42 @@ export function rentalToday(now = new Date()) {
   return `${parts.year}-${parts.month}-${parts.day}`;
 }
 
-export function defaultRentalDate(today: string) {
-  const date = new Date(`${today}T00:00:00Z`);
-  if (weekdays[date.getUTCDay()] !== 'Monday') return today;
-  return new Date(date.getTime() + dayMilliseconds).toISOString().slice(0, 10);
+export function defaultRentalPeriod(today: string) {
+  const start = new Date(`${today}T00:00:00Z`);
+  if (weekdays[start.getUTCDay()] === 'Monday') start.setUTCDate(start.getUTCDate() + 1);
+  return {
+    pickup: rentalInputLabel.format(start),
+    returnDate: rentalInputLabel.format(start.getTime() + dayMilliseconds),
+  };
 }
 
-export function validRentalDuration(days: number) {
-  return Number.isInteger(days) && days >= 1 && days <= maximumRentalDays;
+function parseRentalDate(input: string) {
+  const parts = /^(\d{2})\.?(\d{2})\.?(\d{4})$/.exec(input.trim());
+  if (!parts) return null;
+  const [, day, month, year] = parts;
+  const isoDate = `${year}-${month}-${day}`;
+  const date = new Date(`${isoDate}T00:00:00Z`);
+  if (Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== isoDate) return null;
+  return date;
 }
 
-export function rentalQuote(product: Product, pickup: string, days: number) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(pickup) || !validRentalDuration(days)) return null;
-  const start = new Date(`${pickup}T00:00:00Z`);
-  if (Number.isNaN(start.getTime()) || start.toISOString().slice(0, 10) !== pickup) return null;
+export function normalizeRentalDateInput(input: string) {
+  const date = parseRentalDate(input);
+  return date ? rentalInputLabel.format(date) : input;
+}
 
-  const end = new Date(start.getTime() + days * dayMilliseconds);
+export function rentalQuote(product: Product, pickup: string, returnDate: string, today: string) {
+  const start = parseRentalDate(pickup);
+  if (!start) return { error: 'pickup-date' } as const;
+  if (start.toISOString().slice(0, 10) < today) return { error: 'past' } as const;
+
+  const end = parseRentalDate(returnDate);
+  if (!end) return { error: 'return-date' } as const;
+
+  const days = (end.getTime() - start.getTime()) / dayMilliseconds;
+  if (days < 1) return { error: 'order' } as const;
+  if (days > maximumRentalDays) return { error: 'limit' } as const;
+
   const startDay = weekdays[start.getUTCDay()];
   const endDay = weekdays[end.getUTCDay()];
   const regular = toMinor(product.firstDay) + (days - 1) * toMinor(product.nextDay);
@@ -44,5 +65,5 @@ export function rentalQuote(product: Product, pickup: string, days: number) {
     }
   }
 
-  return { start, end, regular, total, offer, pending: pending < total ? pending : null, monday: startDay === 'Monday' || endDay === 'Monday' };
+  return { start, end, days, regular, total, offer, pending: pending < total ? pending : null, monday: startDay === 'Monday' || endDay === 'Monday' };
 }
