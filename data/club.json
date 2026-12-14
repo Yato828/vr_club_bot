@@ -1,0 +1,222 @@
+{
+  "currency": "BYN",
+  "locale": "ru-BY",
+  "timezone": "Europe/Minsk",
+  "club": {
+    "name": "VR Club Bot",
+    "address": "Витебск, ул. Димитрова, 10А",
+    "hours": "10:00–23:00 ежедневно",
+    "phone": "+375 29 516 01 06",
+    "tel": "+375295160106",
+    "telegram": "https://t.me/VRclubBot",
+    "whatsapp": "https://wa.me/375295160106",
+    "source": "https://musical-kitten-7207ee.netlify.app",
+    "status": "confirm_before_publication"
+  },
+  "rental": [
+    {
+      "slug": "ps5",
+      "name": "PlayStation 5",
+      "firstDay": 40,
+      "nextDay": 25,
+      "promos": [
+        {
+          "days": 3,
+          "price": 65,
+          "start": "Saturday",
+          "end": "Tuesday",
+          "description": "Три дня по цене двух"
+        },
+        {
+          "days": 3,
+          "price": 65,
+          "start": "Tuesday",
+          "end": "Friday",
+          "description": "Три дня по цене двух"
+        },
+        {
+          "days": 2,
+          "price": 55,
+          "start": "Sunday",
+          "end": "Tuesday",
+          "description": "Скидка 40% на вторые сутки",
+          "fixedPrice": true
+        }
+      ],
+      "source": "client_message"
+    },
+    {
+      "slug": "ps4",
+      "name": "PlayStation 4",
+      "firstDay": 30,
+      "nextDay": 17,
+      "promos": [
+        {
+          "days": 3,
+          "price": 47,
+          "status": "confirm_days",
+          "description": "Три дня по цене двух"
+        },
+        {
+          "days": 2,
+          "price": 40,
+          "start": "Sunday",
+          "end": "Tuesday",
+          "description": "Скидка 40% на вторые сутки",
+          "fixedPrice": true
+        }
+      ],
+      "source": "client_message"
+    },
+    {
+      "slug": "nintendo-switch",
+      "name": "Nintendo Switch",
+      "firstDay": 30,
+      "nextDay": 20,
+      "promos": [
+        {
+          "days": 3,
+          "price": 50,
+          "start": "Saturday",
+          "end": "Tuesday",
+          "description": "Три дня по цене двух"
+        },
+        {
+          "days": 3,
+          "price": 50,
+          "start": "Tuesday",
+          "end": "Friday",
+          "description": "Три дня по цене двух"
+        },
+        {
+          "days": 2,
+          "price": 42,
+          "start": "Sunday",
+          "end": "Tuesday",
+          "description": "Скидка 40% на вторые сутки",
+          "fixedPrice": true
+        }
+      ],
+      "source": "client_message"
+    },
+    {
+      "slug": "oculus-quest",
+      "name": "Oculus Quest",
+      "firstDay": 55,
+      "nextDay": 35,
+      "promos": [
+        {
+          "days": 3,
+          "price": 90,
+          "start": "Tuesday",
+          "end": "Friday"
+        },
+        {
+          "days": 3,
+          "price": 90,
+          "start": "Saturday",
+          "end": "Tuesday"
+        },
+        {
+          "days": 2,
+          "price": 75,
+          "start": "Sunday",
+          "end": "Tuesday",
+          "description": "Скидка 40% на вторые сутки",
+          "fixedPrice": true
+        }
+      ],
+      "source": "client_message"
+    }
+  ],
+  "delivery": {
+    "maximum": 8,
+    "first": 0,
+    "firstConditional": false,
+    "hours": "с 10:00 до 22:00",
+    "included": [
+      "Доставка, установка и подключение",
+      "Обучение для начинающих",
+      "Возврат оборудования после аренды"
+    ]
+  },
+  "rentalTerms": [
+    "Арендодатель оставляет за собой право не выдавать оборудование без объяснения причины отказа",
+    "ЗАЯВКИ НА ТЕКУЩИЙ ДЕНЬ ПРИНИМАЮТСЯ С 10:00 ДО 20:00",
+    "В ПОНЕДЕЛЬНИК ПРОКАТ НЕ РАБОТАЕТ",
+    "Оборудование выдаётся лицу от 18 лет по паспорту",
+    "Оборудование выдаётся по договору проката"
+  ],
+  "playstationKit": [
+    "Консоль с играми",
+    "Два геймпада",
+    "Сетевой кабель, HDMI и USB кабель"
+  ],
+  "rentalDescriptions": {
+    "ps5": "Домашняя игровая консоль от Sony. На ней запускают игры с высокой графикой, быстрыми загрузками и тактильным контроллером DualSense.",
+    "ps4": "Домашняя консоль для сюжетных игр, гонок и спортивных матчей. Если игра поддерживает локальный мультиплеер, можно сыграть вдвоём на одном телевизоре.",
+    "nintendo-switch": "Компактная портативная консоль со своим экраном. На ней можно играть в дороге, а дома подключить к телевизору через док-станцию.",
+    "oculus-quest": "Автономный шлем виртуальной реальности. Игры запускаются прямо в шлеме, а в виртуальном мире можно оглядываться и взаимодействовать с предметами движениями рук."
+  },
+  "play": {
+    "status": "old_site_confirm",
+    "rates": [
+      {
+        "slug": "ps5",
+        "hour": 8
+      },
+      {
+        "slug": "ps4",
+        "hour": 7
+      },
+      {
+        "slug": "nintendo-switch",
+        "hour": 7
+      },
+      {
+        "slug": "oculus-quest",
+        "sessions": [
+          {
+            "minutes": 15,
+            "price": 5
+          },
+          {
+            "minutes": 30,
+            "price": 13
+          },
+          {
+            "minutes": 60,
+            "price": 18
+          }
+        ]
+      }
+    ]
+  },
+  "birthday": {
+    "status": "old_site_confirm",
+    "decorated": {
+      "2h": 200,
+      "3h": 270,
+      "additionalHour": 50,
+      "additionalHourRule": "confirm"
+    },
+    "plain": {
+      "hour": 80
+    },
+    "included": [
+      "Игровые зоны с приставками",
+      "Зоны виртуальной реальности",
+      "Место для сладкого стола и отдыха"
+    ],
+    "decoratedExtras": [
+      "Воздушные шары",
+      "Световое и музыкальное оформление",
+      "Подарок имениннику"
+    ],
+    "oldSiteDetailsToConfirm": [
+      "Три зоны с приставками",
+      "Три зоны виртуальной реальности",
+      "Наличие и совместимость Kinect"
+    ]
+  }
+}

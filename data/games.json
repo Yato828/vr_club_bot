@@ -1,0 +1,333 @@
+{
+  "games": [
+    {
+      "id": "professor-layton-steam",
+      "title": "Professor Layton and the New World of Steam",
+      "platforms": [
+        "ps5",
+        "nintendo-switch"
+      ],
+      "releaseDate": "2026-12-10",
+      "cover": "/brand-assets/games/professor-layton-steam.webp",
+      "coverSource": "https://www.nintendo.com/us/store/products/professor-layton-and-the-new-world-of-steam-switch/"
+    },
+    {
+      "id": "rayman-legends-retold",
+      "title": "Rayman Legends Retold",
+      "platforms": [
+        "ps5"
+      ],
+      "releaseDate": "2026-12-03",
+      "cover": "/brand-assets/games/rayman-legends-retold.webp",
+      "coverSource": "https://store.playstation.com/en-us/product/EP0001-PPSA34056_00-STBSTD0000000000"
+    },
+    {
+      "id": "dragon-quest-withered-world",
+      "title": "DRAGON QUEST MONSTERS: The Withered World",
+      "platforms": [
+        "ps5",
+        "nintendo-switch"
+      ],
+      "releaseDate": "2026-12-03",
+      "cover": "/brand-assets/games/dragon-quest-withered-world.webp",
+      "coverSource": "https://www.nintendo.com/us/store/products/dragon-quest-monsters-the-withered-world-switch/"
+    },
+    {
+      "id": "gta-vi",
+      "title": "Grand Theft Auto VI",
+      "platforms": [
+        "ps5"
+      ],
+      "releaseDate": "2026-11-19",
+      "cover": "/brand-assets/games/gta-vi.webp",
+      "coverSource": "https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-GTAVISTANDARD001"
+    },
+    {
+      "id": "sons-of-sparta",
+      "title": "God of War Sons of Sparta",
+      "platforms": [
+        "ps4"
+      ],
+      "releaseDate": "2026-11-16",
+      "cover": "/brand-assets/games/sons-of-sparta.webp",
+      "coverSource": "https://www.playstation.com/en-us/games/god-of-war-sons-of-sparta/"
+    },
+    {
+      "id": "barbie-rewind",
+      "title": "Barbie Rewind",
+      "platforms": [
+        "ps4"
+      ],
+      "releaseDate": "2026-11-12",
+      "cover": "/brand-assets/games/barbie-rewind.webp",
+      "coverSource": "https://store.playstation.com/en-gb/product/UP0182-PPSA33905_00-BREWIND000000000"
+    },
+    {
+      "id": "project-hail-mary",
+      "title": "Project Hail Mary: Journey Among the Stars",
+      "platforms": [
+        "oculus-quest"
+      ],
+      "releaseDate": "2026-11-12",
+      "cover": "/brand-assets/games/project-hail-mary.webp",
+      "coverSource": "https://www.maze-theory.com/our-games/projecthailmaryvr"
+    },
+    {
+      "id": "payday-aces-high",
+      "title": "PAYDAY: Aces High",
+      "platforms": [
+        "oculus-quest"
+      ],
+      "releaseDate": "2026-11-05",
+      "cover": "/brand-assets/games/payday-aces-high.webp",
+      "coverSource": "https://store.steampowered.com/app/3456660/PAYDAY_Aces_High/"
+    },
+    {
+      "id": "fc-27",
+      "title": "EA SPORTS FC 27",
+      "platforms": [
+        "ps5",
+        "ps4",
+        "nintendo-switch"
+      ],
+      "releaseDate": "2026-09-25",
+      "cover": "/brand-assets/games/fc-27.webp",
+      "coverSource": "https://store.playstation.com/en-us/product/UP0006-PPSA34015_00-27STANDARDBUNDLE"
+    },
+    {
+      "id": "minecraft",
+      "title": "Minecraft",
+      "platforms": [
+        "ps5",
+        "ps4",
+        "nintendo-switch"
+      ],
+      "cover": "/brand-assets/games/minecraft.webp",
+      "coverSource": "https://store.playstation.com/en-us/product/UP4433-PPSA17221_00-MINECRAFTPS50000"
+    },
+    {
+      "id": "batman-arkham-shadow",
+      "title": "Batman: Arkham Shadow",
+      "platforms": [
+        "oculus-quest"
+      ],
+      "cover": "/brand-assets/games/batman-arkham-shadow.webp",
+      "coverSource": "https://www.dc.com/games/batman-arkham-shadow-2024"
+    },
+    {
+      "id": "fc-26",
+      "title": "EA SPORTS FC 26",
+      "genre": "Футбол",
+      "platforms": [
+        "ps5",
+        "ps4"
+      ],
+      "cover": "/brand-assets/games/fc-26.webp",
+      "coverSource": "https://www.playstation.com/en-us/games/ea-sports-fc-26/"
+    },
+    {
+      "id": "gran-turismo-7",
+      "title": "Gran Turismo 7",
+      "genre": "Гонки",
+      "platforms": [
+        "ps5",
+        "ps4"
+      ],
+      "cover": "/brand-assets/games/gran-turismo-7.webp",
+      "coverSource": "https://www.playstation.com/en-us/games/gran-turismo-7/"
+    },
+    {
+      "id": "astro-bot",
+      "title": "ASTRO BOT",
+      "genre": "Платформер",
+      "platforms": [
+        "ps5"
+      ],
+      "cover": "/brand-assets/games/astro-bot.webp",
+      "coverSource": "https://www.playstation.com/en-us/games/astro-bot/"
+    },
+    {
+      "id": "spider-man-2",
+      "title": "Marvel’s Spider-Man 2",
+      "genre": "Приключения",
+      "platforms": [
+        "ps5"
+      ],
+      "cover": "/brand-assets/games/spider-man-2.webp",
+      "coverSource": "https://www.playstation.com/en-us/games/marvels-spider-man-2/"
+    },
+    {
+      "id": "it-takes-two",
+      "title": "It Takes Two",
+      "genre": "Приключения для двоих",
+      "platforms": [
+        "ps5",
+        "ps4",
+        "nintendo-switch"
+      ],
+      "cover": "/brand-assets/games/it-takes-two.webp",
+      "coverSource": "https://www.playstation.com/en-us/games/it-takes-two/"
+    },
+    {
+      "id": "sackboy",
+      "title": "Sackboy: A Big Adventure",
+      "genre": "Платформер",
+      "platforms": [
+        "ps5",
+        "ps4"
+      ],
+      "cover": "/brand-assets/games/sackboy.webp",
+      "coverSource": "https://www.playstation.com/en-us/games/sackboy-a-big-adventure/"
+    },
+    {
+      "id": "god-of-war",
+      "title": "God of War",
+      "genre": "Приключения",
+      "platforms": [
+        "ps4"
+      ],
+      "cover": "/brand-assets/games/god-of-war.webp",
+      "coverSource": "https://www.playstation.com/en-us/games/god-of-war/"
+    },
+    {
+      "id": "mortal-kombat-11",
+      "title": "Mortal Kombat 11",
+      "genre": "Файтинг",
+      "platforms": [
+        "ps4"
+      ],
+      "cover": "/brand-assets/games/mortal-kombat-11.webp",
+      "coverSource": "https://www.playstation.com/en-us/games/mortal-kombat-11/"
+    },
+    {
+      "id": "the-last-of-us-part-ii",
+      "title": "The Last of Us Part II",
+      "genre": "Сюжетный экшен",
+      "platforms": [
+        "ps4"
+      ],
+      "cover": "/brand-assets/games/the-last-of-us-part-ii.webp",
+      "coverSource": "https://www.playstation.com/en-us/games/the-last-of-us-part-ii/"
+    },
+    {
+      "id": "mario-kart-8-deluxe",
+      "title": "Mario Kart 8 Deluxe",
+      "genre": "Гонки",
+      "platforms": [
+        "nintendo-switch"
+      ],
+      "cover": "/brand-assets/games/mario-kart-8-deluxe.webp",
+      "coverSource": "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-switch/"
+    },
+    {
+      "id": "super-mario-wonder",
+      "title": "Super Mario Bros. Wonder",
+      "genre": "Платформер",
+      "platforms": [
+        "nintendo-switch"
+      ],
+      "cover": "/brand-assets/games/super-mario-wonder.webp",
+      "coverSource": "https://www.nintendo.com/us/store/products/super-mario-bros-wonder-switch/"
+    },
+    {
+      "id": "mario-party-jamboree",
+      "title": "Super Mario Party Jamboree",
+      "genre": "Мини-игры для компании",
+      "platforms": [
+        "nintendo-switch"
+      ],
+      "cover": "/brand-assets/games/mario-party-jamboree.webp",
+      "coverSource": "https://www.nintendo.com/us/store/products/super-mario-party-jamboree-switch/"
+    },
+    {
+      "id": "switch-sports",
+      "title": "Nintendo Switch Sports",
+      "genre": "Спортивные игры",
+      "platforms": [
+        "nintendo-switch"
+      ],
+      "cover": "/brand-assets/games/switch-sports.webp",
+      "coverSource": "https://www.nintendo.com/us/store/products/nintendo-switch-sports-switch/"
+    },
+    {
+      "id": "super-smash-bros-ultimate",
+      "title": "Super Smash Bros. Ultimate",
+      "genre": "Файтинг",
+      "platforms": [
+        "nintendo-switch"
+      ],
+      "cover": "/brand-assets/games/super-smash-bros-ultimate.webp",
+      "coverSource": "https://www.nintendo.com/us/store/products/super-smash-bros-ultimate-switch/"
+    },
+    {
+      "id": "zelda-breath-of-the-wild",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "genre": "Приключения в открытом мире",
+      "platforms": [
+        "nintendo-switch"
+      ],
+      "cover": "/brand-assets/games/zelda-breath-of-the-wild.webp",
+      "coverSource": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-switch/"
+    },
+    {
+      "id": "beat-saber",
+      "title": "Beat Saber",
+      "genre": "Ритм-игра",
+      "platforms": [
+        "oculus-quest"
+      ],
+      "cover": "/brand-assets/games/beat-saber.webp",
+      "coverSource": "https://store.steampowered.com/app/620980/"
+    },
+    {
+      "id": "job-simulator",
+      "title": "Job Simulator",
+      "genre": "Симулятор профессий",
+      "platforms": [
+        "oculus-quest"
+      ],
+      "cover": "/brand-assets/games/job-simulator.webp",
+      "coverSource": "https://store.steampowered.com/app/448280/"
+    },
+    {
+      "id": "walkabout-mini-golf",
+      "title": "Walkabout Mini Golf",
+      "genre": "Мини-гольф",
+      "platforms": [
+        "oculus-quest"
+      ],
+      "cover": "/brand-assets/games/walkabout-mini-golf.webp",
+      "coverSource": "https://store.steampowered.com/app/1408230/"
+    },
+    {
+      "id": "eleven-table-tennis",
+      "title": "Eleven Table Tennis",
+      "genre": "Настольный теннис",
+      "platforms": [
+        "oculus-quest"
+      ],
+      "cover": "/brand-assets/games/eleven-table-tennis.webp",
+      "coverSource": "https://store.steampowered.com/app/488310/"
+    },
+    {
+      "id": "superhot-vr",
+      "title": "SUPERHOT VR",
+      "genre": "Экшен",
+      "platforms": [
+        "oculus-quest"
+      ],
+      "cover": "/brand-assets/games/superhot-vr.webp",
+      "coverSource": "https://store.steampowered.com/app/617830/"
+    },
+    {
+      "id": "pistol-whip",
+      "title": "Pistol Whip",
+      "genre": "Ритм-шутер",
+      "platforms": [
+        "oculus-quest"
+      ],
+      "cover": "/brand-assets/games/pistol-whip.webp",
+      "coverSource": "https://store.steampowered.com/app/1079800/"
+    }
+  ]
+}

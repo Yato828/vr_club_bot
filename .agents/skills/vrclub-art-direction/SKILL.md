@@ -1,0 +1,5 @@
+---
+name: vrclub-art-direction
+description: Create and critique distinct VR Club Bot website concepts using the existing logo, real venue imagery and clear service navigation; use for visual redesign and responsive page composition.
+---
+Read `spec/DESIGN.md` and `spec/UX.md`. Start from the three tasks customers actually perform. Create three compositionally distinct options, not themes. Produce real browser previews at desktop and mobile; critique each against the old site's rejection and anti-template constraints. Use only rights-cleared brand assets. Use Cyrillic-friendly typography, contrast and precise price units. Inspect first viewport without scrolling: all three paths discoverable, readable and not buried behind animation. Choose default A unless directed otherwise. Maintain a coherent system across interior routes without repeating the same hero or card grid. Record choices and open issues in DESIGN.md. Never misrepresent a placeholder as an actual photo or invent business facts.
