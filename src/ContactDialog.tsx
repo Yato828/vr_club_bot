@@ -27,12 +27,12 @@ export function ContactMethods({ draft }: { draft?: string }) {
   </div>;
 }
 
-export function ContactButton({ label = 'Связаться с менеджером', draft }: { label?: string; draft?: string }) {
+export function ContactButton({ draft }: { draft?: string }) {
   const open = useContext(ContactDialogContext);
   if (!open) throw new Error('ContactButton requires ContactDialogProvider');
   return <button className="button contact-button" type="button" aria-haspopup="dialog" aria-controls={dialogId}
     onClick={event => open(event.currentTarget, draft)}>
-    <Icon name="chat" size={20} />{label}
+    <Icon name="chat" size={20} />Связаться с менеджером
   </button>;
 }
 

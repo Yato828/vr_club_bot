@@ -32,13 +32,6 @@ export function RentalCatalog() {
     <Breadcrumb><span aria-current="page">Прокат</span></Breadcrumb>
     <div className="page-heading rental-heading">
       <h1>Прокат</h1>
-      <div className="rental-heading-actions">
-        <div className="rental-heading-links">
-          <a href="#rental-estimate" className="text-link">Рассчитать прокат <Icon name="arrow" size={16} /></a>
-          <a href="#accounts" className="text-link">К аренде аккаунтов <Icon name="arrow" size={16} /></a>
-        </div>
-        <ContactButton />
-      </div>
     </div>
     <div className="equipment-grid">
       {products.map(product => <article className="equipment-card" key={product.slug}>

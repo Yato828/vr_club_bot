@@ -1,13 +1,13 @@
 import { useLayoutEffect, useRef } from 'react';
 import { Link, Outlet, ScrollRestoration, useLocation } from 'react-router-dom';
 import { club, clubEntrance } from './club';
-import { ContactButton, ContactDialogProvider } from './ContactDialog';
+import { ContactDialogProvider } from './ContactDialog';
 import { Header, Icon } from './ui';
 
 function Footer() {
   return <footer className="site-footer">
     <div className="container footer-grid">
-      <div className="footer-identity">
+      <div>
         <Link className="footer-brand" to="/">VR Club Bot</Link>
         <p>Клуб виртуальной реальности в Витебске</p>
       </div>
@@ -16,7 +16,6 @@ function Footer() {
         <Link className="footer-link" to="/map"><Icon name="pin" size={17} />{club.address}</Link>
         <p>{clubEntrance}</p>
       </div>
-      <ContactButton label="Связаться" />
     </div>
   </footer>;
 }
